@@ -37,7 +37,7 @@ I care about software that holds up in real use: proper security groups, ACLs, a
 
 ### [Real Estate Management — Odoo 17](https://github.com/ma7moudAbbas/Realestate-Managment-)
 
-A portfolio-quality Odoo 17 addon for managing residential and commercial property operations end to end: property inventory, tenants, lease contracts, rent payments, maintenance requests, CRM leads, a tenant portal, public website listings, and a versioned JSON API.
+Odoo 17 addon for managing residential and commercial property operations end to end: property inventory, tenants, lease contracts, rent payments, maintenance requests, CRM leads, a tenant portal, public website listings, and a versioned JSON API.
 
 - **Complete business workflow** — Draft → Active → Expired/Cancelled lease lifecycle with date and overlap validation, automated property state sync, payment tracking by method, and maintenance scheduling.
 - **Security by design** — manager and agent groups, ACLs, record rules, tenant-scoped portal isolation, and API-key auth that still enforces Odoo permissions.
