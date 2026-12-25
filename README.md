@@ -16,9 +16,15 @@
 
 ## About Me
 
-I'm an Odoo developer based in Cairo, Egypt, focused on building custom Odoo applications end to end — from data models and security rules to portal pages, public websites, REST APIs, reports, tests, and CI.
+I'm Mahmoud Abbas, an Odoo developer based in Cairo, Egypt. I build custom Odoo applications end to end — designing data models and business workflows, implementing backend logic with Python and the Odoo ORM, and building clear XML/QWeb views, portals, websites, and reports.
 
-My main experience comes from building **Real Estate Management**, a portfolio-quality Odoo 17 addon that covers the full property-management workflow: properties, tenants, lease contracts, rent payments, maintenance, CRM leads, a tenant portal, public listings, and a versioned JSON API.
+I care about software that holds up in real use: proper security groups, ACLs, and record rules, predictable state workflows, tested behavior, clear documentation, and repeatable setup with Docker and CI. I work with Odoo 17, PostgreSQL, REST APIs, QWeb, Docker, and GitHub Actions, and I enjoy turning business requirements into maintainable, practical ERP features.
+
+I studied at **New Cairo Technological University** and like working where business needs meet practical software.
+
+I'm friendly, direct, and collaborative in conversation. I ask focused questions to understand the real problem, explain technical decisions in plain language, and keep clients and teammates updated from planning through delivery.
+
+I'm available for freelance and contract Odoo projects and open to collaborating on new ideas.
 
 ## What I Do
 
@@ -30,15 +36,17 @@ My main experience comes from building **Real Estate Management**, a portfolio-q
 
 ### Tech Stack
 
-![Odoo 17](https://img.shields.io/badge/Odoo-17-714B67?style=flat-square&logo=odoo&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3-017E84?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-714B67?style=flat-square&logo=postgresql&logoColor=white)
-![XML / QWeb](https://img.shields.io/badge/XML%20%2F%20QWeb-views-017E84?style=flat-square&logo=xml&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-v1-714B67?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Compose-017E84?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI-714B67?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-version%20control-017E84?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-GNU%2FLinux-714B67?style=flat-square&logo=linux&logoColor=white)
+<p>
+  <img alt="Odoo 17" width="48" height="48" src="https://cdn.simpleicons.org/odoo/714B67" />
+  <img alt="Python" src="https://img.icons8.com/color/48/python.png" />
+  <img alt="PostgreSQL" src="https://img.icons8.com/color/48/postgreesql.png" />
+  <img alt="XML / QWeb" src="https://img.icons8.com/color/48/xml.png" />
+  <img alt="REST API" src="https://img.icons8.com/color/48/api.png" />
+  <img alt="Docker" src="https://img.icons8.com/color/48/docker.png" />
+  <img alt="GitHub Actions" width="48" height="48" src="https://cdn.simpleicons.org/githubactions/017E84" />
+  <img alt="Git" src="https://img.icons8.com/color/48/git.png" />
+  <img alt="Linux" src="https://img.icons8.com/color/48/linux.png" />
+</p>
 
 ## Featured Project
 
